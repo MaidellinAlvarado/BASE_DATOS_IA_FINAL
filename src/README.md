@@ -22,9 +22,3 @@ Este proyecto es un backend desarrollado con Node.js, TypeScript y Express, dise
 
 ### 1. Configuración de Entorno
 Renombrar el archivo `.env.example` a `.env` y configurar las credenciales:
-```env
-PORT=3000
-SUPABASE_URL=https://mwrtnfweubhttqhmfpwz.supabase.co
-OLLAMA_BASE_URL=http://127.0.0.1:11434
-OLLAMA_CHAT_MODEL=gemma3
-OLLAMA_EMBEDDING_MODEL=nomic-embed-text
