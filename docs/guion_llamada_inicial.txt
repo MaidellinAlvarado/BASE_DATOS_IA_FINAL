@@ -1,0 +1,5 @@
+curl -X POST http://localhost:3000/api/documents/ingest \
+  -F "file=@./docs/guion_llamada_inicial.txt" \
+  -F "title=Guion de llamada inicial" \
+  -F "category=Ventas" \
+  -F "tags=guion, llamada, ventas"
